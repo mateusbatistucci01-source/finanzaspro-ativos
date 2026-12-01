@@ -1,9 +1,10 @@
 name: Publicar Carrossel Instagram 18h30 (BRT)
 
 on:
-  schedule:
-    # Todo dia às 18h30 de Brasília (America/Sao_Paulo, UTC-3) = 21:30 UTC
-    - cron: '30 21 * * *'
+  # PAUSADO: descomente o bloco abaixo para reativar as postagens diárias às 18h30 (BRT)
+  # schedule:
+  #   # Todo dia às 18h30 de Brasília (America/Sao_Paulo, UTC-3) = 21:30 UTC
+  #   - cron: '30 21 * * *'
   workflow_dispatch:
     inputs:
       post_id:
